@@ -1,29 +1,33 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
+
 html,
-body{
+body {
     font-family: "Lato", sans-serif;
     height: 100%;
     width: 100%;
     padding: 1vh;
     background-color: black;
 }
-.container{
+
+.container {
     color: white;
     margin: 0 auto;
     max-width: 80%;
 }
-.button{
+
+.button {
     display: flex;
     justify-content: space-between;
     margin-bottom: 0.5rem;
     justify-content: spabe;
 }
-.button a{
-    
+
+.button a {
+
     width: fit-content;
     color: white;
     margin-left: 4rem;
@@ -35,13 +39,15 @@ body{
     border-radius: 30px;
     text-decoration: none;
 }
-.content{
+
+.content {
 
     display: flex;
     justify-content: center;
     gap: 2rem;
 }
-.firstslide{
+
+.firstslide {
     display: flex;
     flex-direction: column;
     gap: 2rem;
@@ -52,7 +58,8 @@ body{
     width: 20vw;
     padding: 3rem;
 }
-.profilepic{    
+
+.profilepic {
     display: flex;
     justify-content: center;
     overflow: hidden;
@@ -63,37 +70,41 @@ body{
     box-shadow: 0 0 10px 2px rgba(88, 87, 87, 0.5);
     transition: 0.3s ease-in-out;
 }
-.profilepic img{
+
+.profilepic img {
     display: inline-block;
-    box-shadow: 0 0 10px 2px rgba(88, 87, 87, 0.5); 
+    box-shadow: 0 0 10px 2px rgba(88, 87, 87, 0.5);
     border-radius: 40px;
     height: 20vh;
-    
+
 }
 
-.profilepic:hover{
+.profilepic:hover {
     transform: scale(1.05);
 
 }
-.name{
+
+.name {
     text-align: center;
     display: flex;
     flex-direction: column;
     gap: 1rem;
     border-bottom: 1px solid white;
 }
-.name h3{
+
+.name h3 {
     display: inline-block;
     color: #fff;
     border-radius: 15px;
     width: fit-content;
     margin: 0 auto;
-    background-color: gray;
+    background-color: rgb(54, 53, 53);
     padding: 1vh;
     margin-bottom: 1em;
-    
+
 }
-.ndslide{
+
+.ndslide {
     display: flex;
     flex-direction: column;
     gap: 2rem;
@@ -102,5 +113,97 @@ body{
     border-radius: 30px;
     height: 150vh;
     width: 50vw;
-    
+
+}
+
+.contact_items {
+    margin-top: 2em;
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+}
+
+.list {
+    display: flex;
+    gap: 1.5em;
+    text-decoration: none;
+    list-style-type: none;
+    align-items: center;
+
+}
+
+.fa-solid {
+    display: inline-block;
+}
+
+.list i {
+    color: goldenrod;
+    display: flex;
+    justify-content: center;
+    padding: 1rem 1.5rem;
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+
+.items {
+    line-height: 1.5em;
+}
+
+.items label {
+    font-weight: bold;
+    color: grey;
+}
+
+.footer {
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer_icon {
+    margin-top: 2rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.footer_icon a {
+    align-items: center;
+    color: white;
+    font-size: 2.5rem;
+}
+
+/* This is 2nd slide */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+
+.head_items {
+    align-items: center;
+    background-color: rgb(54, 53, 53);
+    border-radius: 0 30px;
+    /* border: 1px solid black; */
+    display: flex;
+    gap: 2rem;
+    padding: 1.5em;
+}
+
+.head_items a {
+    align-items: center;
+    color: white;
+    font-size: larger;
+    text-decoration: none;
+}
+a.active{
+    color: goldenrod;
+}
+.head h3{
+    margin-left: 3rem; 
+    margin-top: 2rem;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 1.4px;
 }
