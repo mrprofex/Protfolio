@@ -200,9 +200,25 @@ a.active{
     color: goldenrod;
 }
 .head h3{
+    padding-bottom: 1px;
     margin-left: 3rem; 
     margin-top: 2rem;
     font-size: 2rem;
     font-weight: 700;
     letter-spacing: 1.4px;
+    border-bottom: 8px solid goldenrod;
+    border-radius: 10px;
+}
+
+.nd_container{
+    padding: 0 1.5em;
+}
+.paragrah{
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+.paragrah p{
+    line-height: 2;
+    letter-spacing: 1.8px;
 }
