@@ -62,7 +62,6 @@ body {
 .profilepic {
     display: flex;
     justify-content: center;
-    overflow: hidden;
     height: 20vh;
     border-radius: 40px;
     width: fit-content;
