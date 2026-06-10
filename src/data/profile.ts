@@ -26,15 +26,15 @@ export const profile = {
     'Motivated by building projects that solve real problems.',
   ],
   social: {
-    github: 'https://github.com/',
-    linkedin: 'https://linkedin.com/in/',
-    instagram: 'https://instagram.com/',
+    github: 'https://github.com/mrprofex',
+    linkedin: 'https://linkedin.com/in/vivek-kumar-patar-064953369',
+    instagram: 'https://www.instagram.com/vivek.kr.patar?igsh=N3piODB1MGJybzQx',
     twitter: 'https://x.com/',
     whatsapp: 'https://wa.me/917970586436',
   },
   journey: [
     {
-      year: '2023',
+      year: '2024',
       title: 'Started CSE Diploma',
       description: 'Began formal education in Computer Science Engineering, exploring programming fundamentals.',
     },

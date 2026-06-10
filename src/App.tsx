@@ -1,9 +1,12 @@
 import { Background } from './components/layout/Background'
 import { Footer } from './components/layout/Footer'
 import { Navbar } from './components/layout/Navbar'
+import { ProgressIndicator } from './components/layout/ProgressIndicator'
 import { About } from './components/sections/About'
-import { ComingSoon } from './components/sections/ComingSoon'
+import { Contact } from './components/sections/Contact'
 import { Hero } from './components/sections/Hero'
+import { Projects } from './components/sections/Projects'
+import { Skills } from './components/sections/Skills'
 
 function App() {
   return (
@@ -21,33 +24,12 @@ function App() {
       <main>
         <Hero />
         <About />
-
-        <ComingSoon
-          id="skills"
-          label="Skills"
-          title="Technologies I work with"
-          description="Categorized skills with interactive progress indicators — arriving in Phase 2."
-        />
-        <ComingSoon
-          id="projects"
-          label="Projects"
-          title="Featured work & case studies"
-          description="Project cards with filtering, live demos, and GitHub links — arriving in Phase 2."
-        />
-        <ComingSoon
-          id="experience"
-          label="Experience"
-          title="Professional journey"
-          description="Internships, freelance work, and client projects — arriving in Phase 2."
-        />
-        <ComingSoon
-          id="contact"
-          label="Contact"
-          title="Let's work together"
-          description="Contact form with validation and social links — arriving in Phase 2."
-        />
+        <Skills />
+        <Projects />
+        <Contact />
       </main>
 
+      <ProgressIndicator />
       <Footer />
     </>
   )
