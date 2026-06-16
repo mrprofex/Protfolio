@@ -218,27 +218,27 @@ export function Projects() {
       </motion.div>
 
       {/* Horizontal Scroll Container */}
-      <div ref={containerRef} className="relative z-10 flex items-center justify-center min-h-[600px]">
+      <div ref={containerRef} className="relative z-10 flex items-center justify-center min-h-[500px] sm:min-h-[550px] md:min-h-[600px]">
         <div
           ref={cardsRef}
-          className="flex gap-6 px-4 will-change-transform"
+          className="flex gap-4 sm:gap-6 px-2 sm:px-4 will-change-transform"
           style={{ width: isMobile ? '100%' : 'fit-content' }}
         >
           {projects.map((project, index) => (
             <motion.div
               key={project.title}
-              className={`project-card flex-shrink-0 w-[320px] sm:w-[380px] md:w-[400px] lg:w-[450px] h-[520px] sm:h-[550px] md:h-[550px] lg:h-[550px] rounded-3xl p-4 sm:p-6 backdrop-blur-xl border border-white/10 shadow-2xl relative overflow-hidden group`}
+              className={`project-card flex-shrink-0 w-[280px] sm:w-[340px] md:w-[380px] lg:w-[420px] xl:w-[450px] h-[480px] sm:h-[520px] md:h-[550px] lg:h-[550px] rounded-2xl sm:rounded-3xl p-3 sm:p-4 md:p-6 backdrop-blur-xl border border-white/10 shadow-2xl relative overflow-hidden group`}
               initial={{ opacity: 0, y: 60, scale: 0.85 }}
               whileInView={{ opacity: 1, y: 0, scale: 1 }}
               viewport={{ once: true, margin: '-100px' }}
-              transition={{ 
+              transition={{
                 delay: index * 0.1,
                 duration: 0.6,
                 ease: 'easeOut'
               }}
-              whileHover={{ 
-                scale: 1.05, 
-                y: -8,
+              whileHover={{
+                scale: isMobile ? 1.02 : 1.05,
+                y: isMobile ? -4 : -8,
                 transition: { duration: 0.4, ease: 'easeInOut' }
               }}
               style={{
@@ -253,9 +253,9 @@ export function Projects() {
               {/* Card Content */}
               <div className="relative z-10 h-full flex flex-col">
                 {/* Project Image Placeholder */}
-                <div className="flex-shrink-0 h-48 rounded-2xl bg-gradient-to-br from-white/5 to-white/0 mb-6 flex items-center justify-center overflow-hidden">
+                <div className="flex-shrink-0 h-36 sm:h-40 md:h-48 rounded-xl sm:rounded-2xl bg-gradient-to-br from-white/5 to-white/0 mb-4 sm:mb-6 flex items-center justify-center overflow-hidden">
                   <motion.div
-                    className={`w-20 h-20 rounded-2xl bg-gradient-to-br ${project.gradient} flex items-center justify-center text-white text-3xl font-bold shadow-lg`}
+                    className={`w-16 h-16 sm:w-20 sm:h-20 rounded-xl sm:rounded-2xl bg-gradient-to-br ${project.gradient} flex items-center justify-center text-white text-2xl sm:text-3xl font-bold shadow-lg`}
                     whileHover={{ rotate: 5, scale: 1.1 }}
                   >
                     {project.title[0]}
@@ -263,19 +263,19 @@ export function Projects() {
                 </div>
 
                 {/* Project Info */}
-                <h3 className="text-3xl font-bold text-text-primary mb-3 group-hover:text-accent-indigo transition-colors">
+                <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-text-primary mb-2 sm:mb-3 group-hover:text-accent-indigo transition-colors">
                   {project.title}
                 </h3>
-                <p className="text-text-secondary mb-4 flex-grow">
+                <p className="text-sm sm:text-base text-text-secondary mb-3 sm:mb-4 flex-grow line-clamp-3">
                   {project.description}
                 </p>
 
                 {/* Tech Stack */}
-                <div className="flex flex-wrap gap-2 mb-6">
+                <div className="flex flex-wrap gap-1.5 sm:gap-2 mb-4 sm:mb-6">
                   {project.techStack.map((tech) => (
                     <span
                       key={tech}
-                      className="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm text-text-secondary"
+                      className="px-2 sm:px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs sm:text-sm text-text-secondary"
                     >
                       {tech}
                     </span>
@@ -283,31 +283,33 @@ export function Projects() {
                 </div>
 
                 {/* Buttons */}
-                <div className="flex gap-4">
+                <div className="flex gap-2 sm:gap-4">
                   <a
                     href={project.link}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex-1 flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-gradient-to-r from-accent-indigo to-accent-purple text-white font-medium hover:shadow-lg hover:shadow-accent-indigo/25 transition-all duration-300 group-hover:scale-105"
+                    className="flex-1 flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-4 md:px-6 py-2.5 sm:py-3 md:py-4 rounded-xl sm:rounded-2xl bg-gradient-to-r from-accent-indigo to-accent-purple text-white text-xs sm:text-sm md:text-base font-medium hover:shadow-lg hover:shadow-accent-indigo/25 transition-all duration-300 group-hover:scale-105"
                   >
-                    <ExternalLink size={20} />
-                    <span>Live Demo</span>
-                    <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
+                    <ExternalLink size={16} className="w-4 h-4 sm:w-5 sm:h-5 md:w-5 md:h-5" />
+                    <span className="hidden sm:inline">Live Demo</span>
+                    <span className="sm:hidden">Demo</span>
+                    <ArrowRight size={16} className="w-4 h-4 sm:w-5 sm:h-5 md:w-5 md:h-5 group-hover:translate-x-1 transition-transform" />
                   </a>
                   <a
                     href={project.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex-1 flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-white/5 border border-white/10 text-text-primary font-medium hover:bg-white/10 hover:border-white/20 transition-all duration-300 group-hover:scale-105"
+                    className="flex-1 flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-4 md:px-6 py-2.5 sm:py-3 md:py-4 rounded-xl sm:rounded-2xl bg-white/5 border border-white/10 text-text-primary text-xs sm:text-sm md:text-base font-medium hover:bg-white/10 hover:border-white/20 transition-all duration-300 group-hover:scale-105"
                   >
-                    <Github size={20} />
-                    <span>GitHub</span>
+                    <Github size={16} className="w-4 h-4 sm:w-5 sm:h-5 md:w-5 md:h-5" />
+                    <span className="hidden sm:inline">GitHub</span>
+                    <span className="sm:hidden">Code</span>
                   </a>
                 </div>
               </div>
 
               {/* Hover Glow */}
-              <div className="absolute -inset-1 bg-gradient-to-r from-accent-indigo to-accent-purple rounded-3xl opacity-0 group-hover:opacity-30 blur-2xl transition-all duration-500 ease-in-out" />
+              <div className="absolute -inset-1 bg-gradient-to-r from-accent-indigo to-accent-purple rounded-2xl sm:rounded-3xl opacity-0 group-hover:opacity-30 blur-2xl transition-all duration-500 ease-in-out" />
             </motion.div>
           ))}
         </div>
