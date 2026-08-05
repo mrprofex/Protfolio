@@ -10,6 +10,7 @@ export const profile = {
   ],
   education: {
     degree: 'Diploma in Computer Science Engineering',
+    
     status: 'Pursuing',
   },
   careerGoal:
